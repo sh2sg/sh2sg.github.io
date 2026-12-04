@@ -1,5 +1,5 @@
 ! Title: sh2sg custom filters
-! Version: 2026.11.06-7
+! Version: 2026.12.04-1
 
 @@||gov.sg$document
 @@||vqbn.com$document
@@ -230,4 +230,6 @@ vava8.com##aside[class="right-sidebar"],div[class="ad-container"],div[class="fee
 /usr/plugins/Im/assets/js/*.js
 /usr/plugins/ai/common/*.js
 ##div.float_buttom
+znigddzwz.cc
+##div[data-sdk-ad-bubble]
 
